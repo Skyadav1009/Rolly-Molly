@@ -418,12 +418,12 @@ const TvDetails = ({ tvId: tvIdProp }) => {
 
   if (error) return (
     <div className="min-h-[60vh] flex items-center justify-center p-6">
-      <div className="bg-red-900/20 border border-red-700/50 rounded-2xl p-8 max-w-sm w-full text-center">
-        <p className="text-red-300 mb-6">{error}</p>
+      <div className="bg-blue-900/20 border border-blue-700/50 rounded-2xl p-8 max-w-sm w-full text-center">
+        <p className="text-blue-300 mb-6">{error}</p>
         <button
           onClick={load}
           disabled={retrying}
-          className="w-full flex items-center justify-center gap-2 bg-red-600 hover:bg-red-700 disabled:opacity-50 text-white font-semibold px-6 py-3 rounded-xl transition-colors"
+          className="w-full flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-700 disabled:opacity-50 text-white font-semibold px-6 py-3 rounded-xl transition-colors"
         >
           <FaRedo className={retrying ? "animate-spin" : ""} />
           {retrying ? "Retrying…" : "Retry"}
@@ -449,13 +449,13 @@ const TvDetails = ({ tvId: tvIdProp }) => {
   };
 
   return (
-    <div className="min-h-screen bg-[#07080a] text-gray-200 selection:bg-red-500/30">
+    <div className="min-h-screen bg-[#060b16] text-gray-200 selection:bg-blue-500/30">
       <SEO
-        title={`${tv.name}${year ? ` (${year})` : ''} — Watch Free on HollyBolly`}
+        title={`${tv.name}${year ? ` (${year})` : ''} — Watch Free on Rolly-Molly`}
         description={
           tv.overview
-            ? `${tv.overview.slice(0, 150).trim()}… Stream ${tv.name} free on HollyBolly.`
-            : `Stream ${tv.name} free on HollyBolly.`
+            ? `${tv.overview.slice(0, 150).trim()}… Stream ${tv.name} free on Rolly-Molly.`
+            : `Stream ${tv.name} free on Rolly-Molly.`
         }
         image={
           tv.backdrop_path
@@ -497,11 +497,11 @@ const TvDetails = ({ tvId: tvIdProp }) => {
               style={{ filter: "brightness(0.6) contrast(1.1) saturate(1.1)", transform: "scale(1.02)" }}
             />
           ) : (
-            <div className="w-full h-full bg-[#111319] bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-gray-800 to-[#111319]" />
+            <div className="w-full h-full bg-[#101b30] bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-gray-800 to-[#101b30]" />
           )}
           {/* Gradients */}
-          <div className="absolute inset-0 bg-gradient-to-t from-[#07080a] via-[#07080a]/60 to-transparent" />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#07080a]/90 via-[#07080a]/50 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#060b16] via-[#060b16]/60 to-transparent" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#060b16]/90 via-[#060b16]/50 to-transparent" />
         </div>
 
         {/* Back Button */}
@@ -532,7 +532,7 @@ const TvDetails = ({ tvId: tvIdProp }) => {
           {/* Info */}
           <div className="flex-1 max-w-3xl pb-2">
             {tv.tagline && (
-              <p className="text-red-400 font-semibold tracking-wider text-xs md:text-sm uppercase mb-3 drop-shadow-md">
+              <p className="text-blue-400 font-semibold tracking-wider text-xs md:text-sm uppercase mb-3 drop-shadow-md">
                 {tv.tagline}
               </p>
             )}
@@ -563,11 +563,11 @@ const TvDetails = ({ tvId: tvIdProp }) => {
                  onClick={toggleWatchlist}
                  className={`flex items-center gap-2 backdrop-blur-md text-white font-bold px-6 py-3 rounded-xl transition-all active:scale-[0.98] ${
                    inWatchlist 
-                     ? 'bg-red-600/20 hover:bg-red-600/30 border border-red-500/50' 
+                     ? 'bg-blue-600/20 hover:bg-blue-600/30 border border-blue-500/50'
                      : 'bg-white/10 hover:bg-white/20 border border-white/10'
                  }`}
                >
-                 <FaBookmark className={inWatchlist ? "text-red-400" : ""} /> 
+                 <FaBookmark className={inWatchlist ? "text-blue-400" : ""} />
                  {inWatchlist ? "Remove from Watchlist" : "Add to Watchlist"}
                </button>
             </div>
@@ -580,7 +580,7 @@ const TvDetails = ({ tvId: tvIdProp }) => {
                 {overview.length > 240 && (
                   <button
                     onClick={() => setShowOverview(p => !p)}
-                    className="mt-3 text-white font-semibold hover:text-red-400 transition-colors text-sm underline underline-offset-4"
+                    className="mt-3 text-white font-semibold hover:text-blue-400 transition-colors text-sm underline underline-offset-4"
                   >
                     {showOverview ? "Show Less" : "Read More"}
                   </button>
@@ -595,9 +595,9 @@ const TvDetails = ({ tvId: tvIdProp }) => {
       <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 md:px-12 -mt-4 md:-mt-10 mb-12">
         <div className="relative mb-6">
           {/* Subtle Video Player Glow Backdrop */}
-          <div className="absolute -inset-1 bg-gradient-to-r from-red-600/30 to-blue-600/30 blur-2xl opacity-50 z-0 rounded-2xl md:rounded-[2rem]"></div>
+          <div className="absolute -inset-1 bg-gradient-to-r from-blue-600/30 to-blue-600/30 blur-2xl opacity-50 z-0 rounded-2xl md:rounded-[2rem]"></div>
           
-          <div className="relative z-10 bg-[#0f1117]/80 backdrop-blur-xl border border-white/5 rounded-2xl md:rounded-[2rem] p-2 md:p-4 shadow-2xl ring-1 ring-white/5">
+          <div className="relative z-10 bg-[#0b1324]/80 backdrop-blur-xl border border-white/5 rounded-2xl md:rounded-[2rem] p-2 md:p-4 shadow-2xl ring-1 ring-white/5">
             {playingSeason !== null && playingEpisode !== null ? (
               <MemoizedVideoPlayer
                 tvId={tvId}
@@ -635,7 +635,7 @@ const TvDetails = ({ tvId: tvIdProp }) => {
               <button
                 onClick={() => jumpEpisode(1)}
                 disabled={activeEpisodeIndex < 0 || activeEpisodeIndex >= sortedEpisodes.length - 1}
-                className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-red-600/90 hover:bg-red-500 border border-red-500/50 text-white disabled:opacity-30 disabled:cursor-not-allowed transition-all duration-200 text-sm font-semibold shadow-[0_0_15px_rgba(220,38,38,0.2)]"
+                className="flex items-center gap-2 px-5 py-2.5 rounded-xl bg-blue-600/90 hover:bg-blue-500 border border-blue-500/50 text-white disabled:opacity-30 disabled:cursor-not-allowed transition-all duration-200 text-sm font-semibold shadow-[0_0_15px_rgba(37,99,235,0.2)]"
               >
                 Next
                 <FaStepForward className="text-xs" />
@@ -669,12 +669,12 @@ const TvDetails = ({ tvId: tvIdProp }) => {
       {/* ── EPISODES SELECTOR ── */}
       {allSeasons.length > 0 && (
         <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 pb-16">
-          <section className="bg-[#111319]/50 backdrop-blur-md rounded-[2rem] border border-white/5 overflow-hidden shadow-2xl">
+          <section className="bg-[#101b30]/50 backdrop-blur-md rounded-[2rem] border border-white/5 overflow-hidden shadow-2xl">
             {/* Header */}
             <div className="flex flex-col sm:flex-row items-center justify-between gap-4 p-5 md:px-8 border-b border-white/[0.04]">
               <div className="flex items-center gap-4 min-w-0 w-full sm:w-auto">
-                <div className="flex items-center justify-center w-10 h-10 rounded-2xl bg-gradient-to-br from-red-500/20 to-red-500/5 border border-red-500/20 shrink-0">
-                  <BiTv className="text-red-400 text-lg" />
+                <div className="flex items-center justify-center w-10 h-10 rounded-2xl bg-gradient-to-br from-blue-500/20 to-blue-500/5 border border-blue-500/20 shrink-0">
+                  <BiTv className="text-blue-400 text-lg" />
                 </div>
                 <div>
                   <h2 className="text-lg md:text-xl font-bold text-white mb-0.5">Episodes</h2>
@@ -692,7 +692,7 @@ const TvDetails = ({ tvId: tvIdProp }) => {
                   value={episodeQuery}
                   onChange={(e) => setEpisodeQuery(e.target.value)}
                   placeholder="Search episodes…"
-                  className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white/[0.03] border border-white/10 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-red-500/50 focus:bg-white/[0.05] transition-all"
+                  className="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white/[0.03] border border-white/10 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-blue-500/50 focus:bg-white/[0.05] transition-all"
                 />
               </div>
             </div>
@@ -726,7 +726,7 @@ const TvDetails = ({ tvId: tvIdProp }) => {
                           setPlayingSeason(season.season_number);
                           setPlayingEpisode(defaultEpisode);
                         }}
-                        className={`shrink-0 px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 ${isViewing ? 'bg-red-600 text-white shadow-[0_4px_14px_rgba(220,38,38,0.4)]' : 'bg-white/[0.04] text-gray-400 hover:bg-white/[0.08] hover:text-white border border-white/5'}`}
+                        className={`shrink-0 px-5 py-2.5 rounded-full text-sm font-semibold transition-all duration-300 ${isViewing ? 'bg-blue-600 text-white shadow-[0_4px_14px_rgba(37,99,235,0.4)]' : 'bg-white/[0.04] text-gray-400 hover:bg-white/[0.08] hover:text-white border border-white/5'}`}
                       >
                         Season {season.season_number}
                       </button>
@@ -760,14 +760,14 @@ const TvDetails = ({ tvId: tvIdProp }) => {
                         className="group relative flex flex-col rounded-2xl overflow-hidden text-left bg-black hover:ring-2 hover:ring-white/20 transition-all duration-300 shrink-0"
                         style={isPlaying ? {
                           ringWidth: '2px',
-                          ringColor: '#dc2626',
-                          boxShadow: '0 10px 30px rgba(220,38,38,0.3)',
+                          ringColor: '#2563eb',
+                          boxShadow: '0 10px 30px rgba(37,99,235,0.3)',
                         } : {
                            ringWidth: '1px',
                            ringColor: 'rgba(255,255,255,0.1)'
                         }}
                       >
-                        <div className={`absolute inset-0 border-2 rounded-2xl pointer-events-none z-20 ${isPlaying ? 'border-red-500' : 'border-white/5 group-hover:border-white/20'} transition-colors`}></div>
+                        <div className={`absolute inset-0 border-2 rounded-2xl pointer-events-none z-20 ${isPlaying ? 'border-blue-500' : 'border-white/5 group-hover:border-white/20'} transition-colors`}></div>
                         
                         {/* Thumbnail */}
                         <div className="relative w-full aspect-video bg-[#0d1117] overflow-hidden">
@@ -789,7 +789,7 @@ const TvDetails = ({ tvId: tvIdProp }) => {
                           </span>
 
                           {isPlaying && (
-                            <span className="absolute top-2 right-2 flex items-center gap-1.5 text-[10px] font-bold bg-red-600 shadow-[0_0_10px_rgba(220,38,38,0.5)] text-white px-2.5 py-1 rounded-full z-10">
+                            <span className="absolute top-2 right-2 flex items-center gap-1.5 text-[10px] font-bold bg-blue-600 shadow-[0_0_10px_rgba(37,99,235,0.5)] text-white px-2.5 py-1 rounded-full z-10">
                               <span className="w-1.5 h-1.5 rounded-full bg-white animate-pulse" />
                               PLAYING
                             </span>
@@ -797,7 +797,7 @@ const TvDetails = ({ tvId: tvIdProp }) => {
 
                           {!isPlaying && (
                             <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center z-10">
-                              <div className="w-12 h-12 rounded-full bg-red-600/90 text-white flex items-center justify-center transform scale-90 group-hover:scale-100 transition-transform duration-300 shadow-lg">
+                              <div className="w-12 h-12 rounded-full bg-blue-600/90 text-white flex items-center justify-center transform scale-90 group-hover:scale-100 transition-transform duration-300 shadow-lg">
                                 <svg className="w-5 h-5 ml-1" fill="currentColor" viewBox="0 0 24 24">
                                   <path d="M8 5v14l11-7z" />
                                 </svg>
@@ -807,7 +807,7 @@ const TvDetails = ({ tvId: tvIdProp }) => {
                         </div>
 
                         {/* Info */}
-                        <div className={`px-4 py-3.5 flex-1 relative z-10 ${isPlaying ? 'bg-red-950/40' : 'bg-[#151821]'}`}>
+                        <div className={`px-4 py-3.5 flex-1 relative z-10 ${isPlaying ? 'bg-blue-950/40' : 'bg-[#151821]'}`}>
                           <p className={`text-sm font-bold line-clamp-2 leading-snug ${isPlaying ? 'text-white' : 'text-gray-300 group-hover:text-white'}`}>
                             {ep.name || `Episode ${ep.episode_number}`}
                           </p>
@@ -839,7 +839,7 @@ const TvDetails = ({ tvId: tvIdProp }) => {
         <section className="px-4 sm:px-6 md:px-12 pb-16">
           <div className="max-w-7xl mx-auto">
             <h3 className="text-xl md:text-2xl font-bold text-white mb-6 tracking-tight flex items-center gap-3">
-              <span className="w-1.5 h-6 bg-red-500 rounded-full inline-block"></span>
+              <span className="w-1.5 h-6 bg-blue-500 rounded-full inline-block"></span>
               More Like This
             </h3>
             
@@ -873,11 +873,11 @@ const TvDetails = ({ tvId: tvIdProp }) => {
       <footer className="bg-[#040507] border-t border-white/5">
         <div className="max-w-7xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs md:text-sm text-gray-500">
           <div className="flex items-center gap-2">
-            <span className="text-white font-black text-base">Holly<span className="text-red-500">Bolly</span></span>
+            <span className="text-white font-black text-base">Rolly-<span className="text-sky-400">Molly</span></span>
             <span className="mx-2 opacity-50">|</span>
           </div>
           <div className="flex items-center gap-2">
-            <span>© {new Date().getFullYear()} HollyBolly</span>
+            <span>© {new Date().getFullYear()} Rolly-Molly</span>
             <span className="mx-2 opacity-50">|</span>
             <span>
               Data by{' '}

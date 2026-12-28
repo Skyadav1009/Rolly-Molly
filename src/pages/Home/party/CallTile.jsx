@@ -140,7 +140,7 @@ export function VoiceControls({ remote, name, onBlocked }) {
             </button>
             <label className="flex flex-1 min-w-0 items-center gap-1 pr-2 tabular-nums">
                 <input type="range" min="0" max={maxVolume} step="5"
-                    className="min-w-0 flex-1 h-8 cursor-pointer accent-red-500"
+                    className="min-w-0 flex-1 h-8 cursor-pointer accent-blue-500"
                     aria-label={name + ' voice volume'}
                     aria-valuetext={audibleVolume + '%'}
                     value={audibleVolume}

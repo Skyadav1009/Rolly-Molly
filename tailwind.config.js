@@ -8,10 +8,10 @@ export default {
       },
       colors: {
         gray: {
-          900: '#121212', // Darker gray for deep background
-          800: '#1f1f1f', // Slightly lighter for surfaces
-          700: '#2d2d2d', // For borders or hover states
-          600: '#404040', // For secondary text or icons
+          900: '#0a1222', // Darker gray for deep background
+          800: '#111f36', // Slightly lighter for surfaces
+          700: '#233652', // For borders or hover states
+          600: '#435777', // For secondary text or icons
           // You might want to define 500, 400, 300 etc. for text, lighter elements
           // e.g., 300: '#d1d5db' // Light gray text
         }
@@ -34,14 +34,5 @@ export default {
       // Add other customizations like fontFamily if needed
     },
   },
-  plugins: [
-    // Add the scrollbar plugin here
-    require('tailwindcss-scrollbar'),
-    // You might also want the forms plugin for better form styling
-    // require('@tailwindcss/forms'),
-    // Or the typography plugin for prose styling
-    // require('@tailwindcss/typography'),
-     // Or line-clamp for text truncation
-    
-  ],
+  plugins: [],
 }

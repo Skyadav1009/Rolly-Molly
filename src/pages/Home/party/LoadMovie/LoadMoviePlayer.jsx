@@ -92,7 +92,7 @@ export default function LoadMoviePlayer({ state, dispatch, me, friend, call, rec
             playing={state.playing && ready && !audioBlocked && !call.error && draft === null}>
             <div className="w-full flex gap-2 items-center tabular-nums">
                 <span>{format(draft ?? roomTime)}</span>
-                <input type="range" aria-label="Room timeline" className="min-w-0 flex-1 accent-red-500"
+                <input type="range" aria-label="Room timeline" className="min-w-0 flex-1 accent-blue-500"
                     disabled={!controller || !limit || reconnecting} min="0" max={limit || 1} step="0.1"
                     value={draft ?? roomTime} onChange={event => setDraft(Number(event.target.value))}
                     onPointerUp={seek} onKeyUp={seek} onPointerCancel={() => setDraft(null)} onBlur={() => setDraft(null)} />
@@ -112,7 +112,7 @@ export default function LoadMoviePlayer({ state, dispatch, me, friend, call, rec
                 local.setMuted(!muted);
                 setMuted(!muted);
             }}>{muted ? <FaVolumeMute /> : <FaVolumeUp />}</button>
-            {!systemVolume && <input type="range" aria-label="My movie volume" className="load-volume accent-red-500"
+            {!systemVolume && <input type="range" aria-label="My movie volume" className="load-volume accent-blue-500"
                 min="0" max="1" step="0.05" value={muted ? 0 : volume} onChange={changeVolume} />}
             <button type="button" aria-label="Audio and subtitles" aria-haspopup="dialog" title="Audio and subtitles"
                 className={captions ? 'primary' : ''} disabled={!file} onClick={() => dialog.current.showModal()}>Audio &amp; CC</button>
@@ -135,7 +135,7 @@ export default function LoadMoviePlayer({ state, dispatch, me, friend, call, rec
                         : missing.length ? 'Waiting is off' : 'Everyone is ready'}
                 </span>
                 {host && <label className="flex gap-2 items-center text-sm">
-                    <input className="accent-red-500" type="checkbox" checked={wait}
+                    <input className="accent-blue-500" type="checkbox" checked={wait}
                         onChange={() => dispatch({ type: 'local-wait', revision: state.revision })} />
                     Wait for everyone
                 </label>}

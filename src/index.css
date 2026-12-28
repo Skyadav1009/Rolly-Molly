@@ -26,7 +26,8 @@
 
 
 html, body {
-  background-color: black;
+  background-color: #060b16;
+  color-scheme: dark;
 }
 
 #root {
@@ -67,7 +68,7 @@ html, body {
 
 .custom-scrollbar {
   scrollbar-width: thin;
-  scrollbar-color: #4b5563 #1f2937;
+  scrollbar-color: #324b72 #0b1324;
 }
 
 .custom-scrollbar::-webkit-scrollbar {
@@ -76,12 +77,12 @@ html, body {
 }
 
 .custom-scrollbar::-webkit-scrollbar-track {
-  background: #1f2937;
+  background: #0b1324;
   border-radius: 4px;
 }
 
 .custom-scrollbar::-webkit-scrollbar-thumb {
-  background-color: #4b5563;
+  background-color: #324b72;
   border-radius: 4px;
 }
 
@@ -104,7 +105,7 @@ html, body {
 }
 
 .genre-item:focus {
-  outline: 2px solid #8b5cf6;   /* Customize focus outline to match the color scheme */
+  outline: 2px solid #7dd3fc;   /* Customize focus outline to match the color scheme */
   caret-color: transparent;     /* Ensures caret stays hidden on focus */
 }
 @keyframes fadeIn {

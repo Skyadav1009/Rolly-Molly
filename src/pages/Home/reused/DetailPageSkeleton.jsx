@@ -7,9 +7,9 @@ const DetailPageSkeleton = ({ type = "movie" }) => {
   const isTv = type === "tv";
 
   return (
-    <div className="min-h-screen bg-[#07080a] overflow-hidden">
+    <div className="min-h-screen bg-[#060b16] overflow-hidden">
       {/* ── HERO SECTION ── */}
-      <div className="relative w-full min-h-[70vh] flex flex-col justify-end pt-32 pb-20 bg-[#0f1117] animate-pulse">
+      <div className="relative w-full min-h-[70vh] flex flex-col justify-end pt-32 pb-20 bg-[#0b1324] animate-pulse">
         {/* Back Button Skeleton */}
         <div className="absolute top-0 left-0 right-0 z-20 p-6 md:p-10 flex">
           <div className="h-10 w-24 rounded-full bg-white/5" />
@@ -58,7 +58,7 @@ const DetailPageSkeleton = ({ type = "movie" }) => {
 
       {/* ── PLAYER SECTION ── */}
       <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 md:px-12 -mt-4 md:-mt-10 mb-12">
-        <div className="bg-[#0f1117]/80 rounded-2xl md:rounded-[2rem] p-2 md:p-5 border border-white/5">
+        <div className="bg-[#0b1324]/80 rounded-2xl md:rounded-[2rem] p-2 md:p-5 border border-white/5">
           {/* Frame */}
           <div className={`w-full aspect-video rounded-xl md:rounded-2xl ${pulse}`} />
         </div>
@@ -67,7 +67,7 @@ const DetailPageSkeleton = ({ type = "movie" }) => {
       {/* ── EPISODES (TV ONLY) ── */}
       {isTv && (
         <div className="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 pb-16">
-          <div className="bg-[#111319]/50 rounded-[2rem] border border-white/5 overflow-hidden p-5 md:px-8 pt-6">
+          <div className="bg-[#101b30]/50 rounded-[2rem] border border-white/5 overflow-hidden p-5 md:px-8 pt-6">
             <div className="flex flex-col sm:flex-row gap-4 mb-6 justify-between items-start sm:items-center">
               <div className="flex items-center gap-4">
                 <div className={`w-10 h-10 rounded-2xl ${pulse} shrink-0`} />

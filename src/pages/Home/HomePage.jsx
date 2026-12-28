@@ -42,15 +42,15 @@ export default function HomePage() {
       initial={{ opacity: 0, y: 8 }}
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.16, ease: [0.22, 1, 0.36, 1] }}
-      className="bg-[#0a0c12] min-h-screen"
+      className="bg-[#060b16] min-h-screen"
     >
       <SEO
-        title="HollyBolly — Stream Movies & TV Shows"
-        description="Watch trending movies and TV shows for free. Browse by genre, discover new releases, and stream instantly on HollyBolly — powered by TMDB."
+        title="Rolly-Molly — Stream Movies & TV Shows"
+        description="Watch trending movies and TV shows for free. Browse by genre, discover new releases, and stream instantly on Rolly-Molly — powered by TMDB."
         noSuffix
       />
       
-      <h1 className="sr-only">HollyBolly - Free Movie & TV Show Streaming Platform</h1>
+      <h1 className="sr-only">Rolly-Molly - Free Movie & TV Show Streaming Platform</h1>
 
       <HeroBanner />
 
@@ -63,7 +63,7 @@ export default function HomePage() {
           title="Trending Movies"
           type="movie"
           variant="trending"
-          accent="#ef4444"
+          accent="#38bdf8"
           onSelect={handleSelect}
           onSeeAll={goMovies}
         />
@@ -73,7 +73,7 @@ export default function HomePage() {
           variant="popular"
           showRank
           originalLanguage={['en', 'zh', 'ko', 'ja']}
-          accent="#ef4444"
+          accent="#38bdf8"
           onSelect={handleSelect}
           onSeeAll={goMovies}
         />
@@ -95,7 +95,7 @@ export default function HomePage() {
           variant="popular"
           originalLanguage={['ko', 'ja', 'zh']}
           sinceYear={2020}
-          accent="#f97316"
+          accent="#22d3ee"
           onSelect={handleSelect}
           onSeeAll={goSeries}
         />
@@ -103,7 +103,7 @@ export default function HomePage() {
           title="Trending TV Shows"
           type="tv"
           variant="trending"
-          accent="#8b5cf6"
+          accent="#818cf8"
           onSelect={handleSelect}
           onSeeAll={goSeries}
         />
@@ -112,7 +112,7 @@ export default function HomePage() {
           type="tv"
           variant="trending"
           showRank
-          accent="#8b5cf6"
+          accent="#818cf8"
           onSelect={handleSelect}
           onSeeAll={goSeries}
         />

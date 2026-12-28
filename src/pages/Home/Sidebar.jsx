@@ -7,7 +7,7 @@ import {
   BiTv,
   BiBookmark
 } from 'react-icons/bi';
-import { FaPlay, FaUsers } from 'react-icons/fa';
+import { FaUsers } from 'react-icons/fa';
 import { GENRES, SPECIAL_CATEGORIES } from './tmdb';
 
 const NAV_ITEMS = [
@@ -42,16 +42,14 @@ function Sidebar({ activePage, onNavigate, selectedGenreId, onGenreSelect }) {
       select-none
     ">
 
-      <div className="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-red-500/10 to-transparent pointer-events-none" />
+      <div className="absolute inset-x-0 top-0 h-24 bg-gradient-to-b from-blue-500/10 to-transparent pointer-events-none" />
 
       {/* Logo */}
       <button onClick={() => onNavigate('home')} className="relative flex items-center gap-4 px-[18px] pt-8 pb-8 shrink-0 text-left hover:opacity-90 transition-opacity">
-        <div className="flex items-center justify-center w-[48px] h-[48px] rounded-2xl bg-gradient-to-br from-red-500 to-red-700 shadow-lg shadow-red-900/40 ring-1 ring-white/10 shrink-0">
-          <FaPlay className="text-white text-[15px] ml-0.5" />
-        </div>
+        <img src="/rolly-molly.svg" alt="" className="size-12 shrink-0 rounded-2xl shadow-lg shadow-blue-600/30" />
         <div className="flex flex-col leading-tight whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-200 delay-100">
-          <span className="text-white font-black text-[20px] tracking-tight">HollyBolly</span>
-          <span className="text-red-400/70 text-[10px] font-semibold tracking-[0.22em] uppercase mt-0.5">Streaming</span>
+          <span className="text-white font-black text-[20px] tracking-tight">Rolly-<span className="text-sky-400">Molly</span></span>
+          <span className="text-blue-400/70 text-[10px] font-semibold tracking-[0.22em] uppercase mt-0.5">Streaming</span>
         </div>
       </button>
 
@@ -76,12 +74,12 @@ function Sidebar({ activePage, onNavigate, selectedGenreId, onGenreSelect }) {
                 w-full text-[14px] font-medium whitespace-nowrap
                 border-2 transition-colors duration-200 focus:outline-none
                 ${isActive
-                  ? 'border-red-500/35 bg-red-500/15 text-white shadow-sm shadow-red-950/30'
+                  ? 'border-blue-500/35 bg-blue-500/15 text-white shadow-sm shadow-blue-950/30'
                   : 'border-transparent text-gray-400 hover:text-white hover:bg-white/5 hover:border-transparent'
                 }
               `}
             >
-              <Icon className={`text-[24px] shrink-0 transition-colors duration-200 ${isActive ? 'text-red-400' : ''}`} />
+              <Icon className={`text-[24px] shrink-0 transition-colors duration-200 ${isActive ? 'text-blue-400' : ''}`} />
               <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-200 delay-75">
                 {label}
               </span>
@@ -115,14 +113,14 @@ function Sidebar({ activePage, onNavigate, selectedGenreId, onGenreSelect }) {
                       w-full text-[13px] font-medium whitespace-nowrap
                       border-2 transition-colors duration-200 focus:outline-none text-left
                       ${isActiveGenre
-                        ? 'border-red-500/30 bg-red-500/15 text-white'
+                        ? 'border-blue-500/30 bg-blue-500/15 text-white'
                         : 'border-transparent text-gray-500 hover:text-gray-200 hover:bg-white/5 hover:border-transparent'
                       }
                     `}
                   >
                     <span className={`
                       w-2 h-2 rounded-full shrink-0 transition-all duration-200
-                      ${isActiveGenre ? 'bg-red-400' : 'bg-gray-700'}
+                      ${isActiveGenre ? 'bg-blue-400' : 'bg-gray-700'}
                     `} />
                     <span className="opacity-0 group-hover:opacity-100 transition-opacity duration-200 delay-75">
                       {genre.name}

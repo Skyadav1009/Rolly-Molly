@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512">
+  <title>Rolly-Molly</title>
+  <defs>
+    <linearGradient id="blue" x2=".8" y2="1">
+      <stop stop-color="#54e0ff"/>
+      <stop offset=".55" stop-color="#2875fa"/>
+      <stop offset="1" stop-color="#293ad6"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="17" fill="url(#blue)"/>
+  <path fill="white" fill-rule="evenodd" d="M17 51V13h18a14 14 0 0 1 7 26l9 12H39l-9-13h-3v13zm11-30v15l13-7.5z"/>
+</svg>

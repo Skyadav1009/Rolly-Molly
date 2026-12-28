@@ -1,14 +1,14 @@
 import { Helmet } from 'react-helmet-async';
 
-const SITE_NAME = 'HollyBolly';
-const SITE_URL  = import.meta.env.VITE_SITE_URL || 'https://www.weflix.app';
-const DEFAULT_IMAGE = `${SITE_URL}/hollybolly2.png`;
+const SITE_NAME = 'Rolly-Molly';
+const SITE_URL  = import.meta.env.VITE_SITE_URL?.trim().replace(/\/+$/, '') || 'https://rolly-molly.vercel.app';
+const DEFAULT_IMAGE = `${SITE_URL}/rolly-molly-preview.png`;
 
 /**
  * Reusable SEO component.
  *
  * Props:
- *  title        – page title (appended with " | HollyBolly" unless noSuffix)
+ *  title        – page title (appended with " | Rolly-Molly" unless noSuffix)
  *  description  – meta description (max ~160 chars)
  *  image        – absolute OG image URL
  *  url          – canonical URL (defaults to current href)
@@ -26,7 +26,7 @@ export default function SEO({
   jsonLd,
 }) {
   const fullTitle = title
-    ? noSuffix ? title : `${title} | ${SITE_NAME}`
+    ? noSuffix || title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`
     : `${SITE_NAME} — Movie & TV Streaming`;
 
   const metaDescription =
@@ -65,11 +65,16 @@ export default function SEO({
       <meta property="og:image:alt"   content={fullTitle} />
       <meta property="og:url"         content={canonical} />
 
+      {metaImage === DEFAULT_IMAGE && <meta property="og:image:width" content="1200" />}
+      {metaImage === DEFAULT_IMAGE && <meta property="og:image:height" content="630" />}
+
       {/* Twitter Card */}
       <meta name="twitter:card"        content="summary_large_image" />
       <meta name="twitter:title"       content={fullTitle} />
       <meta name="twitter:description" content={metaDescription} />
       <meta name="twitter:image"       content={metaImage} />
+
+      <meta name="twitter:image:alt" content={fullTitle} />
 
       {/* JSON-LD structured data */}
       {jsonLd && (

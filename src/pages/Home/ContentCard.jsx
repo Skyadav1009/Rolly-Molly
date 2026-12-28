@@ -49,7 +49,7 @@ const ContentCard = memo(({
   const src = imageError ? placeholderImage : poster;
   const year = releaseDate ? new Date(releaseDate).getFullYear() : null;
   const ratingNum = rating ? Math.round(rating * 10) : null;
-  const ratingColor = rating >= 7 ? 'text-green-400' : rating >= 5 ? 'text-yellow-400' : 'text-red-400';
+  const ratingColor = rating >= 7 ? 'text-green-400' : rating >= 5 ? 'text-yellow-400' : 'text-blue-400';
   const showWatchlistBtn = !!mediaId;
 
   // ── Hover Trailer Logic ──
@@ -170,7 +170,7 @@ const ContentCard = memo(({
 
           {/* Media-type badge — top left */}
           {mediaType && (
-            <div className="absolute top-2 left-2 bg-red-600 text-white text-[9px] font-black uppercase tracking-widest px-1.5 py-0.5 rounded-sm pointer-events-none">
+            <div className="absolute top-2 left-2 bg-blue-600 text-white text-[9px] font-black uppercase tracking-widest px-1.5 py-0.5 rounded-sm pointer-events-none">
               {mediaType === 'tv' ? 'SERIES' : 'MOVIE'}
             </div>
           )}
@@ -178,7 +178,7 @@ const ContentCard = memo(({
           {/* Hover overlay — Play + Watchlist */}
           <div className="absolute inset-0 bg-black/50 opacity-0 group-hover:opacity-100 transition-opacity duration-200 flex items-center justify-center gap-3">
             {/* Play */}
-            <div className="w-12 h-12 rounded-full bg-red-600 shadow-lg shadow-red-700/50 flex items-center justify-center transform scale-75 group-hover:scale-100 transition-transform duration-200">
+            <div className="w-12 h-12 rounded-full bg-blue-600 shadow-lg shadow-blue-700/50 flex items-center justify-center transform scale-75 group-hover:scale-100 transition-transform duration-200">
               <FaPlay className="text-white text-sm ml-0.5" />
             </div>
 
@@ -191,7 +191,7 @@ const ContentCard = memo(({
                   transform scale-75 group-hover:scale-100 transition-all duration-200
                   shadow-lg
                   ${inWatchlist
-                    ? (isWatchlistPage ? 'bg-black/60 hover:bg-red-600/90 border border-white/20 hover:border-red-500' : 'bg-red-600 shadow-red-700/50')
+                    ? (isWatchlistPage ? 'bg-black/60 hover:bg-blue-600/90 border border-white/20 hover:border-blue-500' : 'bg-blue-600 shadow-blue-700/50')
                     : 'bg-white/25 backdrop-blur-sm border border-white/30 hover:bg-white/35'
                   }`}
               >
@@ -231,7 +231,7 @@ const ContentCard = memo(({
           }}
         >
           <div 
-            className={`w-full bg-[#181818] rounded-xl overflow-hidden shadow-[0_20px_60px_rgba(0,0,0,0.95)] ring-1 ring-white/10 animate-in fade-in fill-mode-both zoom-in-75 duration-300 pointer-events-auto flex flex-col ${
+            className={`w-full bg-[#142039] rounded-xl overflow-hidden shadow-[0_20px_60px_rgba(0,0,0,0.95)] ring-1 ring-white/10 animate-in fade-in fill-mode-both zoom-in-75 duration-300 pointer-events-auto flex flex-col ${
               popoutOrigin === 'left' ? 'origin-left' : popoutOrigin === 'right' ? 'origin-right' : 'origin-center'
             }`}
             onMouseLeave={handleMouseLeave}
@@ -267,7 +267,7 @@ const ContentCard = memo(({
                 {/* Dark scrim so it doesn't look too bright */}
                 <div className="absolute inset-0 bg-black/50" />
               </div>
-              <div className="absolute bottom-0 inset-x-0 h-16 bg-gradient-to-t from-[#181818] to-transparent pointer-events-none" />
+              <div className="absolute bottom-0 inset-x-0 h-16 bg-gradient-to-t from-[#142039] to-transparent pointer-events-none" />
               {/* Mute / Unmute button */}
               <button
                 type="button"
@@ -280,7 +280,7 @@ const ContentCard = memo(({
             </div>
 
             {/* Info Panel Bottom */}
-            <div className="px-4 py-4 shrink-0 flex flex-col gap-2.5 relative z-10 -mt-[1px] bg-[#181818]">
+            <div className="px-4 py-4 shrink-0 flex flex-col gap-2.5 relative z-10 -mt-[1px] bg-[#142039]">
               <div className="flex items-center gap-2">
                 <button 
                   onClick={(e) => { e.stopPropagation(); onClick(); }}

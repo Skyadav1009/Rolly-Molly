@@ -1,4 +1,4 @@
-# HollyBolly — Movie & TV Streaming App
+# Rolly-Molly — Movie & TV Streaming App
 
 A modern movie and TV show streaming discovery app built with **React 18**, **Vite**, and **Tailwind CSS**. Browse trending content, filter by genre, search across titles, and watch directly in-browser — all powered by the TMDB API.
 
@@ -48,8 +48,8 @@ A modern movie and TV show streaming discovery app built with **React 18**, **Vi
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/kweephyo-pmt/WeFlix_v2.git HollyBolly
-   cd HollyBolly
+   git clone https://github.com/Skyadav1009/Rolly-Molly.git Rolly-Molly
+   cd Rolly-Molly
    ```
 
 2. **Install dependencies:**

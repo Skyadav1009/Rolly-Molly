@@ -336,7 +336,7 @@ export default function PartyPlayer({ state, canControl, dispatch, call, friend 
                     {partySources.map((item, index) => <option key={item.name} value={index}>{item.name}</option>)}
                 </select>
                 <span>{format(draft ?? displayTime)}</span>
-                <input type="range" className="min-w-0 flex-1 accent-red-500" aria-label="Party timeline"
+                <input type="range" className="min-w-0 flex-1 accent-blue-500" aria-label="Party timeline"
                     disabled={!canControl || !duration} max={duration || 1} step="0.1" value={draft ?? displayTime}
                     onChange={e => { sync.interrupt(); setDraft(Number(e.target.value)); }} onPointerUp={seek} onKeyUp={seek}
                     onPointerCancel={() => setDraft(null)} onBlur={() => setDraft(null)} />
@@ -356,7 +356,7 @@ export default function PartyPlayer({ state, canControl, dispatch, call, friend 
             {source.volume && <label className="flex items-center gap-1 flex-1 min-w-0 justify-end">
                 <span className="hidden sm:inline">Volume</span>
                 <input aria-label="Personal volume" type="range" min="0" max="1" step="0.05" value={volume}
-                    className="w-full max-w-24 min-w-0 accent-red-500" onChange={e => {
+                    className="w-full max-w-24 min-w-0 accent-blue-500" onChange={e => {
                         setVolume(Number(e.target.value));
                         send('setMuted', false);
                     }} />

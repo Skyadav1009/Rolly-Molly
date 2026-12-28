@@ -136,7 +136,7 @@ export default function Party() {
         <main className="watch-party min-h-screen text-white p-4 md:p-8">
             <div className="max-w-7xl mx-auto">
                 <header className="flex justify-between items-center gap-2 mb-6">
-                    <Link to="/" className="text-xl font-black">Holly<span className="text-red-500">Bolly</span></Link>
+                    <Link to="/" className="text-xl font-black">Rolly-<span className="text-sky-400">Molly</span></Link>
                     {state ? <button onClick={() => leave(host ? 'Party ended.' : 'You left the party.')}>
                         {host ? 'End party' : 'Leave party'}
                     </button> : <Link to="/search">Browse titles</Link>}
@@ -228,7 +228,7 @@ export default function Party() {
                                 {state.people.map(person => (
                                     <div key={person.id} className="flex flex-wrap items-center gap-2 border-t border-white/10 pt-2">
                                         <span className="break-all">{person.name}{person === me && ' (you)'}</span>
-                                        <span className="text-red-300 text-xs">{person.role}{person.away && ' · reconnecting'}</span>
+                                        <span className="text-blue-300 text-xs">{person.role}{person.away && ' · reconnecting'}</span>
                                         {local && <span className="text-xs text-gray-300">{labels[person.local.phase]}</span>}
                                         {host && person !== me && <div className="flex gap-2 w-full">
                                             <button onClick={() => dispatch({ type: 'role', id: person.id })}>
@@ -244,7 +244,7 @@ export default function Party() {
                                 <h2 className="font-bold">Party chat</h2>
                                 <div ref={messages} role="log" className="h-40 overflow-auto space-y-2">
                                     {chat.map((item, index) => <div key={index} className="break-words">
-                                        <strong className="text-red-300">{item.name} </strong>{item.text}
+                                        <strong className="text-blue-300">{item.name} </strong>{item.text}
                                     </div>)}
                                 </div>
                                 <div className="flex gap-1">

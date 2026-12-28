@@ -1,11 +1,11 @@
 {
-  "name": "HollyBolly",
-  "short_name": "HollyBolly",
+  "name": "Rolly-Molly",
+  "short_name": "Rolly-Molly",
   "description": "Stream Movies & TV Shows Free",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#000000",
-  "theme_color": "#000000",
+  "background_color": "#060b16",
+  "theme_color": "#060b16",
   "shortcuts": [
     {
       "name": "LoadMovie watch party",
@@ -15,7 +15,7 @@
   ],
   "icons": [
     {
-      "src": "/hollybolly.svg",
+      "src": "/rolly-molly.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any maskable"

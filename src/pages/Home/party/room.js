@@ -88,7 +88,7 @@ export function position(clock) {
 export function openRoom({ code, name, media, iceServers, relayOnly = false }, onState, onError, retryCode, retryJoin, onStatus = () => {}) {
     const hosting = !code;
     const room = code || String(crypto.getRandomValues(new Uint32Array(1))[0] % 10000).padStart(4, '0');
-    const hostId = 'hollybolly-' + room;
+    const hostId = 'rolly-molly-' + room;
     // Bundle room data, microphone and camera on the same network path.
     const options = { config: { iceServers, bundlePolicy: 'max-bundle', iceTransportPolicy: relayOnly ? 'relay' : 'all' } };
     const peer = hosting ? new Peer(hostId, options) : new Peer(options);

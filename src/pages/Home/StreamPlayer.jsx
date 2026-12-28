@@ -45,12 +45,12 @@ export default function StreamPlayer({ media }) {
     return (
         <div className="w-full flex flex-col gap-3">
             <div className="flex flex-wrap items-center gap-3 px-1">
-                <Link to="/party" state={{ media }} className="inline-flex items-center gap-2 rounded-lg bg-red-600 hover:bg-red-500 px-4 py-2 text-sm text-white font-semibold">
+                <Link to="/party" state={{ media }} className="inline-flex items-center gap-2 rounded-lg bg-blue-600 hover:bg-blue-500 px-4 py-2 text-sm text-white font-semibold">
                     <FaUsers /> Watch party
                 </Link>
                 {!needsPermission && <>
                     <label className="flex items-center gap-2 text-xs text-gray-300">
-                        <input type="checkbox" className="accent-red-600" checked={protectedMode}
+                        <input type="checkbox" className="accent-blue-600" checked={protectedMode}
                             onChange={e => setUnprotectedSrc(e.target.checked ? null : src)} />
                         Block pop-ups
                     </label>
@@ -74,7 +74,7 @@ export default function StreamPlayer({ media }) {
                     <button type="button" key={src.name} aria-pressed={source === src}
                         onClick={() => selectSource(src)}
                         className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-all ${source === src
-                            ? 'bg-red-600 text-white shadow-md'
+                            ? 'bg-blue-600 text-white shadow-md'
                             : 'bg-white/5 text-gray-400 hover:bg-white/10 hover:text-white'}`}>
                         Server {idx + 1} ({src.name})
                     </button>
@@ -88,7 +88,7 @@ export default function StreamPlayer({ media }) {
                         {source.name} blocks protected playback. Without protection, it can open new tabs or redirect you.
                     </p>
                     <div className="mt-1 flex flex-wrap justify-center gap-2 text-sm font-semibold text-white">
-                        <button type="button" className="min-h-11 rounded-lg bg-red-600 px-4 py-2 hover:bg-red-500"
+                        <button type="button" className="min-h-11 rounded-lg bg-blue-600 px-4 py-2 hover:bg-blue-500"
                             onClick={() => selectSource(DEFAULT_SOURCE)}>
                             Use {DEFAULT_SOURCE.name} with protection
                         </button>
